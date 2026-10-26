@@ -1,6 +1,6 @@
 # :rocket: Agentic AI Systems: From Prompts to Production
 
-Most AI systems don’t fail at the demo.  They fail in production. https://sahubirendra.gumroad.com/l/agentic-ai-systems
+Most AI systems don’t fail at the demo.  
 
 This repository contains **working implementations of production-style Agentic AI systems**—focused on how real systems are designed, not just how prompts are written.
 
@@ -175,8 +175,7 @@ plotly>=5.18.0
   <img src="https://github.com/user-attachments/assets/1e4a7270-3baf-489c-9949-bfa6ec93ea18" width="30%" />
 </p>
 
-## 📘 Get the Book
-[Agentic AI Systems: From Prompts to Production](https://sahubirendra.gumroad.com/l/agentic-ai-systems)
+
 ---
 
 ## About the Author
